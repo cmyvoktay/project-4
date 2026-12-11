@@ -4,175 +4,111 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080a14">
-    <meta name="description" content="Play Penalty Master, a five-shot neon football penalty shootout against an adaptive goalkeeper.">
-    <title>Penalty Master — Ogtay Jamiyev</title>
+    <meta name="description" content="Play SERVER CATCHER, a neon arcade game about catching useful data and dodging digital threats.">
+    <title>SERVER CATCHER — Ogtay Jamiyev</title>
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/penalty.css">
+    <link rel="stylesheet" href="css/server-catcher.css">
     <script src="js/script.js" defer></script>
-    <script src="js/game.js" defer></script>
+    <script src="js/server-catcher-engine.js" defer></script>
+    <script src="js/server-catcher.js" defer></script>
 </head>
 <body>
     <div class="site-atmosphere" aria-hidden="true"><div class="ambient-glow"></div><div class="grid-overlay"></div><div class="particles"></div></div>
     <header class="site-header">
-        <a class="wordmark" href="index.html" aria-label="Ogtay Jamiyev home"><span class="wordmark-mark">O</span><span>OJT<span class="accent-text">.</span></span></a>
+        <a class="wordmark" href="index.html" aria-label="Home"><span class="wordmark-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 10 8.5-7 8.5 7"></path><path d="M5.5 9v11h13V9"></path><path d="M9.5 20v-6h5v6"></path></svg></span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span></button>
         <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="projects.html">Projects</a></nav>
         <a class="header-contact" href="projects.html">View Projects <span aria-hidden="true">↗</span></a>
+        <div class="header-socials" role="group" aria-label="Social profiles">
+            <a class="header-social-link" href="https://github.com/cmyvoktay" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.01-.7.08-.69.08-.69 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.59 1.21 3.22.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.61 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9Z"/></svg>
+            </a>
+            <a class="header-social-link" href="https://www.linkedin.com/in/oktay-c%C9%99miyev-1b45803b3?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.7H4.97V9.17h2.96v9.53ZM6.45 7.87a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.57 10.83h-2.96v-4.64c0-1.1-.02-2.52-1.54-2.52-1.55 0-1.79 1.2-1.79 2.44v4.72H9.77V9.17h2.84v1.3h.04c.4-.75 1.36-1.54 2.8-1.54 3 0 3.57 1.98 3.57 4.56v5.21Z"/></svg>
+            </a>
+        </div>
     </header>
-    <main class="page-shell inner-page penalty-page">
-        <section class="penalty-game" id="penalty-master" aria-label="Penalty Master football game">
-            <section class="penalty-start" id="start-screen">
-                <div class="penalty-backdrop" aria-hidden="true">
-                    <div class="backdrop-lights"></div><div class="backdrop-crowd"></div><div class="backdrop-pitch"></div>
-                    <div class="backdrop-goal"></div><span class="backdrop-ball"></span>
+    <main class="page-shell inner-page server-page">
+        <section class="server-intro">
+            <p class="eyebrow"><span class="status-dot"></span> PERSONAL ARCHIVE / ARCADE MODE</p>
+            <h1>SERVER <span class="gradient-text">CATCHER</span></h1>
+            <p>Keep the database alive. Catch trusted data, dodge digital threats, and unlock a few things about me along the way.</p>
+        </section>
+
+        <section class="arcade" id="server-catcher" aria-label="SERVER CATCHER arcade game">
+            <div class="arcade-topline">
+                <div class="arcade-brand"><span class="server-mark" aria-hidden="true">▤</span><span><strong>SERVER CATCHER</strong><small>DATABASE DEFENSE SYSTEM</small></span></div>
+                <div class="connection-status"><i></i> SYSTEM ONLINE</div>
+            </div>
+            <div class="game-hud" aria-label="Game status">
+                <div class="hud-stat"><span>SCORE</span><strong id="score">0000</strong></div>
+                <div class="hud-stat hud-lives"><span>DATABASE INTEGRITY</span><strong id="lives" aria-label="3 lives"><i>♥</i><i>♥</i><i>♥</i></strong></div>
+                <div class="hud-stat"><span>SURVIVAL TIME</span><strong id="survival-time">00:00</strong></div>
+                <div class="hud-stat"><span>THREAT LEVEL</span><strong id="difficulty">01 <small>ROOKIE</small></strong></div>
+                <div class="hud-stat"><span>PERSONAL BEST</span><strong id="high-score">0000</strong></div>
+                <div class="hud-actions">
+                    <button class="arcade-icon-button" id="sound-button" type="button" aria-pressed="false" aria-label="Turn sound on" title="Turn sound on">♫<span>SOUND OFF</span></button>
+                    <button class="arcade-icon-button" id="pause-button" type="button" aria-label="Pause game" title="Pause game">Ⅱ<span>PAUSE</span></button>
                 </div>
-                <div class="penalty-start-copy">
-                    <p class="eyebrow"><span class="status-dot"></span> NIGHT MATCH / PENALTY SHOOTOUT</p>
-                    <p class="penalty-overline">ONE KEEPER. FIVE KICKS. YOUR CALL.</p>
-                    <h1>PENALTY<br><span class="gradient-text">MASTER</span></h1>
-                    <p class="penalty-subtitle">Can you beat the goalkeeper?</p>
-                    <div class="player-chip"><span class="player-monogram">OJ</span><span><strong>Ogtay Jamiyev</strong><small>FIVE-SHOT CHALLENGE</small></span><span class="player-record"><b id="start-reward-count">0 / 5</b><small>REWARDS</small></span></div>
-                    <button class="penalty-button penalty-button-primary" type="button" data-action="start-game">TAKE THE KICKS <span aria-hidden="true">↗</span></button>
-                    <div class="penalty-howto">
-                        <strong>HOW TO PLAY</strong>
-                        <p>Move over the goal to aim. Hold the mouse or Space to charge, then release to shoot. Arrow keys aim; 1–5 choose a target and Enter shoots. Pick a skill before a kick. Repeat a corner and the goalkeeper starts reading you.</p>
+            </div>
+
+            <div class="playfield-wrap">
+                <canvas id="game-canvas" aria-label="Game field. Move the database basket with the arrow keys, A and D, mouse, or touch." role="img"></canvas>
+                <div class="game-overlay start-overlay" id="start-overlay">
+                    <div class="overlay-panel start-panel">
+                        <span class="overlay-icon" aria-hidden="true">▤</span>
+                        <p class="overlay-kicker">INCOMING DATA STREAM</p>
+                        <h2>Catch the good.<br><span class="gradient-text">Block the bad.</span></h2>
+                        <p>Move your database left and right. Collect useful files and power-ups; don't let malware through.</p>
+                        <button class="arcade-button primary-button" id="start-button" type="button">START CATCHING <span>→</span></button>
+                        <div class="start-keys"><kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd><span>·</span> mouse / touch</div>
                     </div>
                 </div>
-                <div class="backdrop-match-id" aria-hidden="true">PM<span> / 05</span></div>
+                <div class="game-overlay pause-overlay" id="pause-overlay" hidden>
+                    <div class="overlay-panel compact-panel"><span class="overlay-icon" aria-hidden="true">Ⅱ</span><p class="overlay-kicker">SYSTEM PAUSED</p><h2>Take a breath.</h2><p>Your database is safe. Jump back in when you're ready.</p><button class="arcade-button primary-button" id="resume-button" type="button">RESUME GAME <span>→</span></button></div>
+                </div>
+                <div class="game-overlay reward-overlay" id="reward-overlay" hidden>
+                    <div class="overlay-panel reward-panel">
+                        <p class="overlay-kicker" id="reward-kicker">PERSONAL ARCHIVE / UNLOCKED</p>
+                        <h2>Data recovered.</h2>
+                        <p class="reward-prompt" id="reward-prompt">Your achievement is ready to reveal.</p>
+                        <button class="loot-chest" id="loot-chest" type="button" aria-label="Open achievement chest">
+                            <span class="chest-glow"></span><span class="chest-lid"></span><span class="chest-base"><i></i></span><span class="chest-spark">✦</span>
+                        </button>
+                        <article class="loot-card" id="loot-card" hidden><span>ARCHIVE ENTRY</span><h3 id="loot-title"></h3><p id="loot-detail"></p></article>
+                        <button class="arcade-button primary-button reward-continue" id="reward-continue" type="button" hidden>CONTINUE RUN <span>→</span></button>
+                    </div>
+                </div>
+                <div class="game-overlay gameover-overlay" id="gameover-overlay" hidden>
+                    <div class="overlay-panel gameover-panel">
+                        <p class="overlay-kicker" id="gameover-kicker">CONNECTION LOST / SESSION COMPLETE</p>
+                        <h2 id="gameover-title">GAME <span class="gradient-text">OVER</span></h2>
+                        <h2 class="congratulations-title" id="congratulations-title" hidden>CONGRATULATIONS!</h2>
+                        <p class="completion-message" id="completion-message" hidden>You successfully completed Server Catcher!</p>
+                        <div class="final-stats"><div><span>FINAL SCORE</span><strong id="final-score">0</strong></div><div><span>SURVIVED</span><strong id="final-time">00:00</strong></div><div><span>PERSONAL BEST</span><strong id="final-best">0</strong></div></div>
+                        <div class="final-achievements"><span>ARCHIVE UNLOCKS</span><div id="final-unlocks"></div></div>
+                        <div class="end-actions"><button class="arcade-button primary-button" id="play-again" type="button">PLAY AGAIN <span>↻</span></button><button class="arcade-button secondary-button" id="view-achievements" type="button">VIEW ACHIEVEMENTS <span>◇</span></button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="powerup-status" id="powerup-status" aria-live="polite">
+                <span class="powerup-empty">CATCH A POWER-UP TO ACTIVATE IT</span>
+            </div>
+            <div class="arcade-bottom">
+                <div class="object-legend" aria-label="Game objects">
+                    <span><i class="legend-good">+</i> DATA / BACKUP / KEYS</span><span><i class="legend-bad">!</i> MALWARE</span><span><i class="legend-power">✦</i> POWER-UPS</span>
+                </div>
+                <div class="touch-controls" aria-label="Touch controls"><button type="button" data-move="-1" aria-label="Move database left">←</button><button type="button" data-move="1" aria-label="Move database right">→</button></div>
+                <button class="archive-toggle" id="archive-toggle" type="button" aria-expanded="false" aria-controls="achievement-archive">ACHIEVEMENT ARCHIVE <span>＋</span></button>
+            </div>
+            <section class="achievement-archive" id="achievement-archive" hidden aria-label="Achievement archive">
+                <div class="archive-heading"><div><p class="eyebrow">PERSONAL DATA RECOVERED</p><h2>Achievement archive</h2></div><span id="archive-count">0 / 4 UNLOCKED</span></div>
+                <div class="archive-grid" id="archive-grid"></div>
             </section>
-
-            <section class="penalty-play" id="game-screen" hidden>
-                <div class="penalty-hud">
-                    <div class="hud-match"><span class="hud-kicker">CURRENT LEVEL</span><strong id="hud-round">KICK 01 <i>/ 05</i></strong></div>
-                    <div class="hud-score"><span class="hud-kicker">GOALS</span><strong id="hud-goals">0</strong></div>
-                    <div class="hud-score"><span class="hud-kicker">KICKS LEFT</span><strong id="hud-remaining">5</strong></div>
-                    <div class="hud-score"><span class="hud-kicker">REWARDS</span><strong id="hud-rewards">0 / 5</strong></div>
-                    <div class="hud-actions">
-                        <button class="hud-icon-button" type="button" data-action="achievements" aria-label="View all achievements" title="Achievements">◇</button>
-                        <button class="hud-icon-button" type="button" data-action="sound" aria-label="Turn sound off" title="Sound">♫</button>
-                        <button class="hud-icon-button" type="button" data-action="pause" aria-label="Pause game" title="Pause">Ⅱ</button>
-                    </div>
-                </div>
-                <div class="match-progress"><span id="match-progress-bar"></span></div>
-                <div class="penalty-layout">
-                    <section class="match-panel" aria-label="Penalty kick">
-                        <div class="match-heading"><div><p class="eyebrow">CHAMPIONSHIP NIGHT</p><h2>Choose your corner.</h2></div><span class="match-live"><i></i> LIVE</span></div>
-                        <div class="stadium-view" id="stadium-view">
-                            <div class="stadium-light-beams" aria-hidden="true"></div>
-                            <div class="stadium-crowd" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-                            <div class="stadium-board" aria-hidden="true"><span>GOALS <b id="stadium-goals">0</b></span><span>90:00</span><span>KICKS <b id="stadium-kicks">0 / 5</b></span></div>
-                            <div class="pitch-perspective" aria-hidden="true"></div>
-                            <svg class="flight-guide" id="flight-guide" aria-hidden="true"><path id="flight-path"></path></svg>
-                            <div class="goal-frame" aria-hidden="true"><div class="goal-mesh"></div><span class="goal-post goal-post-left"></span><span class="goal-post goal-post-right"></span><span class="goal-crossbar"></span></div>
-                            <div class="goal-mouth" id="goal-mouth" tabindex="0" role="application" aria-label="Goal target area. Move the pointer to aim, hold to charge and release to shoot. Use arrow keys to aim and Enter to shoot.">
-                                <div class="goal-zone-map" aria-hidden="true">
-                                    <span class="zone-label zone-top-left">TOP LEFT</span><span class="zone-label zone-bottom-left">BOTTOM LEFT</span>
-                                    <span class="zone-label zone-center">CENTER</span><span class="zone-label zone-top-right">TOP RIGHT</span><span class="zone-label zone-bottom-right">BOTTOM RIGHT</span>
-                                </div>
-                                <div class="keeper-figure" id="goalkeeper" data-dive="center" aria-label="Goalkeeper in a vivid purple and cyan kit">
-                                    <svg viewBox="0 0 120 230" role="img" aria-label="Illustrated goalkeeper">
-                                        <defs>
-                                            <linearGradient id="keeper-shirt" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b35cff"/><stop offset=".52" stop-color="#6259f5"/><stop offset="1" stop-color="#16c9dd"/></linearGradient>
-                                            <linearGradient id="keeper-shorts" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#292e70"/><stop offset="1" stop-color="#141a43"/></linearGradient>
-                                            <linearGradient id="keeper-sock" x1="0" x2="1"><stop stop-color="#eaf7ff"/><stop offset=".45" stop-color="#a8d7f0"/><stop offset="1" stop-color="#577fbd"/></linearGradient>
-                                        </defs>
-                                        <ellipse cx="60" cy="222" rx="39" ry="5" fill="#061522" opacity=".8"/>
-                                        <path d="M47 151 43 190 35 215h18l12-48 8 48h18l-5-29-3-39Z" fill="url(#keeper-sock)" stroke="#d7f5ff" stroke-width="2"/>
-                                        <path d="m31 211-4 8q-1 5 5 5h20l2-8-3-5Zm40 0-1 8q1 5 7 5h19q5-1 3-6l-7-7Z" fill="#111936" stroke="#7eeaff" stroke-width="2"/>
-                                        <path d="m38 135 4 28 38 3 6-31-13-11H49Z" fill="url(#keeper-shorts)" stroke="#6978ea" stroke-width="2"/>
-                                        <path d="m43 68-15 5-11 34-8 22q-2 8 6 11l8 3q7 1 10-7l13-27 8-20Zm34 0 15 5 11 34 8 22q2 8-6 11l-8 3q-7 1-10-7l-13-27-8-20Z" fill="url(#keeper-shirt)" stroke="#d7c7ff" stroke-width="2"/>
-                                        <path d="m55 63-17 8-3 45 4 27q1 8 10 9h23q9-1 10-9l4-27-3-45-18-8Z" fill="url(#keeper-shirt)" stroke="#d9d4ff" stroke-width="2"/>
-                                        <path d="m51 69 9 10 9-10m-9 10v50m-18-25h36" fill="none" stroke="#d7faff" stroke-width="3" opacity=".75"/>
-                                        <path d="m28 119-8 12q-4 8 4 12l8 2q6-1 8-7l2-10Zm64 0 8 12q4 8-4 12l-8 2q-6-1-8-7l-2-10Z" fill="#effaff" stroke="#61ddf3" stroke-width="3"/>
-                                        <path d="M47 52q0-24 13-25 14 1 14 25l-4 15H51Z" fill="#d99873" stroke="#ffe0ba" stroke-width="2"/>
-                                        <path d="M46 47q-5-28 15-31 22 2 17 31l-7-8-4-10q-9 10-21 9Z" fill="#201c3e" stroke="#a78bff" stroke-width="2"/>
-                                        <path d="M54 49h4m9 0h4" stroke="#302442" stroke-width="3" stroke-linecap="round"/>
-                                        <path d="M56 59q5 4 10 0" fill="none" stroke="#9e534e" stroke-width="2" stroke-linecap="round"/>
-                                        <path d="M51 148h18" stroke="#bafcff" stroke-width="3" opacity=".8"/>
-                                    </svg>
-                                </div>
-                                <span class="aim-marker" id="aim-marker" aria-hidden="true"><i></i></span>
-                                <span class="fake-flash" id="fake-flash" aria-hidden="true"></span>
-                            </div>
-                            <div class="shooting-grass" aria-hidden="true"><span class="penalty-spot"></span><span class="grass-lines"></span></div>
-                            <div class="match-ball" id="match-ball" aria-hidden="true">
-                                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#f3f6ff" stroke="#b6d6ee" stroke-width="3"/><path d="m50 27 15 11-6 18H41l-6-18Zm0-21 10 21m28 0-13 11m19 23-22-5m-38 0-16 13m28 16 6-25m28 5 8 19m-54-13 3-21M10 40l25-2m-5-31 5 20" fill="#0c1631" stroke="#11192f" stroke-width="4" stroke-linejoin="round"/><path d="m50 27 15 11-6 18H41l-6-18Z" fill="#131b35"/></svg>
-                            </div>
-                            <span class="stadium-caption" aria-hidden="true">THE FINAL WHISTLE IS YOURS</span>
-                        </div>
-                        <div class="shot-controls">
-                            <div class="power-readout"><span class="hud-kicker">SHOT POWER</span><strong id="power-value">0%</strong></div>
-                            <div class="power-track" role="meter" aria-label="Shot power" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="power-meter"><span id="power-fill"></span></div>
-                            <p class="match-message" id="match-message" role="status" aria-live="polite">Move your pointer to aim. Hold to build power.</p>
-                            <button class="penalty-button next-kick-button" id="next-kick" type="button" data-action="next-kick" hidden>NEXT KICK <span aria-hidden="true">→</span></button>
-                        </div>
-                    </section>
-                    <aside class="skill-panel" aria-label="Penalty skills">
-                        <div class="skill-panel-heading"><span class="hud-kicker">MATCH ABILITIES</span><span class="ability-count">LIMITED</span></div>
-                        <button class="skill-card" type="button" data-skill="curve" aria-pressed="false">
-                            <span class="skill-icon curve-icon">↝</span><span class="skill-copy"><strong>CURVE SHOT</strong><small>Bend the flight path and wrong-foot the keeper.</small></span><span class="skill-uses" id="curve-uses">2</span>
-                        </button>
-                        <button class="skill-card" type="button" data-skill="power" aria-pressed="false">
-                            <span class="skill-icon power-icon">ϟ</span><span class="skill-copy"><strong>POWER SHOT</strong><small>Extra pace. Center your aim first.</small></span><span class="skill-uses" id="power-uses">2</span>
-                        </button>
-                        <button class="skill-card" type="button" data-skill="fake" aria-pressed="false">
-                            <span class="skill-icon fake-icon">◉</span><span class="skill-copy"><strong>FAKE SHOT</strong><small>Commit the goalkeeper before you shoot.</small></span><span class="skill-uses" id="fake-uses">2</span>
-                        </button>
-                        <p class="skill-feedback" id="skill-feedback" role="status" aria-live="polite">Select a skill before taking your kick.</p>
-                        <div class="shot-key-guide"><span><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> Aim</span><span><kbd>SPACE</kbd> Charge / release</span><span><kbd>1—5</kbd> Choose a zone</span></div>
-                    </aside>
-                </div>
-                <div class="game-footer"><span id="footer-round">KICK 01 OF 05</span><span>Mouse: hold + release · Keyboard: hold Space</span><button class="text-link" type="button" data-action="achievements">View achievements <span aria-hidden="true">↗</span></button></div>
-            </section>
-
-            <div class="game-overlay" id="reward-overlay" hidden>
-                <section class="reward-dialog" role="dialog" aria-modal="true" aria-labelledby="reward-heading">
-                    <p class="reward-overline" id="reward-overline">GOAL SCORED / REWARD 01</p>
-                    <h2 id="reward-heading">The crowd erupts.</h2>
-                    <p class="reward-intro" id="reward-intro">A personal achievement is ready to unlock.</p>
-                    <button class="reward-chest" type="button" data-action="open-reward" aria-label="Open reward chest">
-                        <span class="chest-aura"></span><span class="chest-lid"></span><span class="chest-body"><i></i></span><span class="chest-spark">✦</span>
-                    </button>
-                    <span class="chest-prompt" id="chest-prompt">TAP TO OPEN</span>
-                    <article class="reward-card" id="reward-card" hidden><span class="reward-card-icon" id="reward-icon">✦</span><strong id="reward-title"></strong><p id="reward-detail"></p></article>
-                    <button class="penalty-button penalty-button-primary reward-continue" id="reward-continue" type="button" data-action="continue-after-reward" hidden>CONTINUE SHOOTOUT <span aria-hidden="true">→</span></button>
-                </section>
-            </div>
-
-            <div class="game-overlay" id="pause-overlay" hidden>
-                <section class="reward-dialog compact-dialog" role="dialog" aria-modal="true" aria-labelledby="pause-heading">
-                    <p class="reward-overline">MATCH PAUSED</p><h2 id="pause-heading">Reset your focus.</h2><p>Your shootout will be waiting right here.</p>
-                    <button class="penalty-button penalty-button-primary" type="button" data-action="resume">RESUME MATCH <span aria-hidden="true">→</span></button>
-                </section>
-            </div>
-
-            <div class="game-overlay" id="achievement-overlay" hidden>
-                <section class="reward-dialog achievement-dialog" role="dialog" aria-modal="true" aria-labelledby="achievement-heading">
-                    <div class="dialog-topline"><div><p class="reward-overline">PLAYER ARCHIVE</p><h2 id="achievement-heading">All achievements</h2></div><button class="dialog-close" type="button" data-action="close-achievements" aria-label="Close achievements">×</button></div>
-                    <p class="reward-intro">Only goals unlock a reward. Items are earned in order, from your first goal to your fifth.</p>
-                    <div class="achievement-list" id="achievement-list"></div>
-                </section>
-            </div>
-
-            <div class="game-overlay" id="end-overlay" hidden>
-                <section class="reward-dialog end-dialog" role="dialog" aria-modal="true" aria-labelledby="end-heading">
-                    <span class="end-trophy" id="end-trophy" aria-hidden="true">🏆</span>
-                    <p class="reward-overline" id="end-overline">FULL TIME</p>
-                    <h2 id="end-heading">Shootout complete.</h2>
-                    <p class="final-score" id="final-score">0 goals from 5 kicks</p>
-                    <p class="reward-intro" id="end-message">Every kick tells part of the story. Take another run at the keeper.</p>
-                    <div class="final-unlocks" id="final-unlocks"></div>
-                    <div class="end-actions">
-                        <button class="penalty-button penalty-button-primary" type="button" data-action="play-again">PLAY AGAIN <span aria-hidden="true">↻</span></button>
-                        <button class="penalty-button" type="button" data-action="achievements">VIEW ALL ACHIEVEMENTS <span aria-hidden="true">◇</span></button>
-                        <a class="penalty-button penalty-button-quiet" href="about.html#penalty-master">RETURN TO ABOUT PAGE <span aria-hidden="true">↑</span></a>
-                    </div>
-                </section>
-            </div>
-
-            <p class="storage-warning" id="storage-warning" role="status" hidden>Achievement storage is unavailable. You can still play this shootout.</p>
+            <p class="game-notice" id="game-notice" role="status" aria-live="polite" hidden></p>
         </section>
     </main>
-    <footer class="site-footer"><a class="footer-wordmark" href="index.html">OJT<span class="accent-text">.</span></a><p>Ogtay Jamiyev <span>·</span> Information Technologies Student</p><div class="footer-links"><a href="https://github.com/cmyvoktay" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/oktay-c%C9%99miyev-1b45803b3" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+    <footer class="site-footer"><p>Ogtay Jamiyev <span>·</span> Information Technologies Student</p><div class="footer-links"><a href="https://github.com/cmyvoktay" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/oktay-c%C9%99miyev-1b45803b3?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
 </body>
 </html>
